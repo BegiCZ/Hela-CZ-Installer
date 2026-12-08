@@ -1,0 +1,50 @@
+HELA CZ v0.9 BETA – JEDNORÁZOVÉ SESTAVENÍ OFFLINE EXE
+Autoři české lokalizace: Martin Begi Beck a ChatGPT (OpenAI)
+
+TENTO NÁSTROJ JE JEN PRO AUTORA PŘEKLADU, NE PRO HRÁČE.
+Na PC, na kterém proběhla úspěšná čistá instalace RC5 pod stejným
+uživatelským účtem, spusť Vytvorit_Hela_CZ_Offline.exe. Není nutný internet.
+Nástroj čte mezipaměť RC5, nic nestahuje ani nemění soubory hry.
+Potvrď, že distribuční oprávnění zahrnuje i přibalení fontu Quentin.
+Pokud není mezipaměť nalezena automaticky, zadej cestu ke složce Hela
+nebo Paks (např. D:\Games\Hela). Pokud na prvním PC chybí kompletní
+cache, použij druhý PC s čistou instalací RC5.
+
+Výstup ve stejné složce:
+  Hela_CZ_Setup_v09_Beta.exe
+  Hela_CZ_Setup_v09_Beta.exe.sha256.txt
+Existující výsledný EXE se nepřepíše. Pro další sestavení použij novou složku.
+Hráčům je určen pouze výsledný EXE (a případně jeho kontrolní součet).
+
+PRO HRÁČE (také v interním README výsledného EXE)
+1. Vypni hru a FModel, pokud jej používáš.
+2. Spusť Hela_CZ_Setup_v09_Beta.exe a potvrď nalezenou složku hry.
+3. Zvol Ano – instalovat / aktualizovat. Všechny potřebné soubory jsou uvnitř.
+4. Ve hře zvol English. Pro odinstalování spusť stejný EXE a zvol Ne.
+Není nutný vlastní Python, FModel ani internet. Překlad je neoficiální beta.
+Původní archivy hry se nepřepisují; předchozí evidovaný stav je zálohován.
+PC Game Pass: RC5 úspěšně instalován na dvou PC. Offline varianta vyžaduje
+praktický test bez internetu, včetně odinstalování a opětovné instalace.
+Steam: prakticky neověřeno. Windows EXE není digitálně podepsaný.
+Pokud nelze potvrdit verzi originální lokalizace, instalátor upozorní na
+experimentální režim. Známou odlišnou verzi odmítne.
+
+AUTORSTVÍ A LICENCE
+Čeština vznikla společnou prací Martina Begi Becka a ChatGPT (OpenAI).
+Martin Begi Beck: volba názvosloví, jazykové připomínky, herní testování.
+ChatGPT: překlady, technická příprava, korektury a instalační nástroje.
+Lora a Averia Serif Libre – SIL OFL; licenční texty jsou uvnitř dat EXE.
+Quentin – Hermansyah / Get Studio; přibalit a upravovat pouze v rozsahu
+získaného souhlasu. Rozsah oprávnění nebyl nezávisle ověřen.
+Python a fontTools – příslušné licence v přibalených archivech.
+Go – licenční text uvnitř instalačních dat a v tomto sestavovacím balíčku.
+
+TECHNICKÉ OVĚŘENÍ
+Překlad (LOCRES) a algoritmus opravy Quentinu jsou totožné s RC5.
+Python ZIP, FontTools WHL a originální Quentin jsou ověřovány proti
+předem známým SHA-256. U Lory a referenčního písma se používá cache z RC5,
+nikoli nezávisle ověřený distribuční hash. Celý přibalený archiv má SHA-256.
+18 instalačních regresních testů, 7 testů sestavení a rozbalení a kontrola
+lokálních zdrojů fontů prošly na Linuxu. Testovací Loru zastupoval místní
+DejaVu Serif; skutečný Windows runtime a fonty Lora/Averia zde nebyly
+k dispozici. Samotné sestavení a instalace ve Windows čekají na test.

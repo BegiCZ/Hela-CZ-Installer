@@ -1,0 +1,31 @@
+{
+  "passed": [
+    "Game Pass discovery: drive / Games / Hela",
+    "Steam VDF and appmanifest discovery (synthetic)",
+    "Read-only PAK extraction, exact original source hashes",
+    "Zlib-compressed entry extraction (synthetic)",
+    "Encrypted PAK refused",
+    "Changed original localization refused",
+    "Clean install, local Quentin, all Czech characters validated",
+    "Existing standalone v0.9 no-op, fonts and archives byte identical",
+    "Original archive and unrelated mod unchanged",
+    "Transactional localization update preserves seven font entries and companions",
+    "Blocked update: exact rollback, journal restored",
+    "Failed journal commit after write: exact rollback",
+    "Changed mod never overwritten/deleted",
+    "Uninstall restores clean original state",
+    "No Quentin permission: original font not extracted or replaced",
+    "Concurrent operation rejected",
+    "Unknown source rejected by default",
+    "Quentin: all 14 glyphs created, previous outlines and advances checked"
+  ],
+  "count": 18,
+  "fixture": "Synthetic PAKs using locally supplied exact export; DejaVu Serif substitute in place of downloaded Lora. No original full game archive.",
+  "platform": "Linux simulation",
+  "windows_tested": false,
+  "unreal_tested": false,
+  "network_blocked": true,
+  "steam_game_tested": false,
+  "python_runtime": "not executed on Windows",
+  "fontTools": "4.63.0"
+}

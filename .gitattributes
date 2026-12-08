@@ -1,0 +1,2 @@
+# Preserve original source and embedded text byte-for-byte, including on Windows.
+* -text

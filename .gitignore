@@ -1,0 +1,17 @@
+# Build output and private/local review inputs
+*.exe
+*.bin
+*.dll
+*.whl
+*.zip
+*.ttf
+*.otf
+*.ufont
+__pycache__/
+*.py[cod]
+.venv/
+Game.locres
+Quentin.ufont
+font-cache/
+RuntimeCache/
+Hela_CZ_Installer_Backup/

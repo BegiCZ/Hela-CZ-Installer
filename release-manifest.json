@@ -1,0 +1,89 @@
+{
+  "release": "0.9 Beta",
+  "go_version": "go1.23.2",
+  "exe": {
+    "name": "Hela_CZ_Setup_v09_Beta.exe",
+    "bytes": 17424057,
+    "sha256": "4b66a38370fe8dc64c30c4929c2182b41f998c803509e840f002c82423e20403"
+  },
+  "launcher": {
+    "bytes": 2679808,
+    "sha256": "31a84e1f885af635a723de3d84e7e8b3ed0f34550e3340900c31f6bab2a30889"
+  },
+  "overlay_zip": {
+    "bytes": 14744193,
+    "sha256": "fa12569c17c9f9c777f3f15e9d070b67096a448805a7ea7be37c600501fc6be8"
+  },
+  "dependencies": {
+    "fonts/averiaseriflibre/AveriaSerifLibre-Bold.ttf": {
+      "bytes": 113916,
+      "sha256": "a4f49c9df1351b6151969737493446fa1add16ed1a22fa8b9a4aecbdffeb1b3b"
+    },
+    "fonts/averiaseriflibre/AveriaSerifLibre-BoldItalic.ttf": {
+      "bytes": 138164,
+      "sha256": "3f6d6fe8403f2080c63a48db0bf862243c6c28785a133da2a9273906eb064cd6"
+    },
+    "fonts/averiaseriflibre/AveriaSerifLibre-Italic.ttf": {
+      "bytes": 130916,
+      "sha256": "c532f0f6ab4e98054942f56de25361505c7c7032c393f2b5ce2d8c82c22b2499"
+    },
+    "fonts/averiaseriflibre/AveriaSerifLibre-Light.ttf": {
+      "bytes": 109968,
+      "sha256": "974986d0a74bb2a888e7fd13e5556388add3ccceeba77c699e43bb3121facf18"
+    },
+    "fonts/averiaseriflibre/AveriaSerifLibre-LightItalic.ttf": {
+      "bytes": 136016,
+      "sha256": "cfd452ad90bddf59b5e20d9e6b623fce176bd7fa4bf53180e95c6ad9d5cb41bc"
+    },
+    "fonts/averiaseriflibre/AveriaSerifLibre-Regular.ttf": {
+      "bytes": 109948,
+      "sha256": "c64545bce66be1d737832337c1188015f9acacc5230ccbeb4ce646a0eaa252da"
+    },
+    "fonts/averiaseriflibre/OFL.txt": {
+      "bytes": 4402,
+      "sha256": "46239ba6485d28553fd944da4ad32a00d9c403aa1c3e111676b0b96fe458d1d4"
+    },
+    "fonts/lora/Lora-Italic[wght].ttf": {
+      "bytes": 221232,
+      "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3"
+    },
+    "fonts/lora/Lora[wght].ttf": {
+      "bytes": 212196,
+      "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
+    },
+    "fonts/lora/OFL.txt": {
+      "bytes": 4423,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+    },
+    "fonts/quentin-verified.otf": {
+      "bytes": 447496,
+      "sha256": "c1434773b367323645e4479566c8ea5bb519971495a24273727492b6cedbd2a8"
+    },
+    "fonttools-4.63.0-py3-none-any.whl": {
+      "bytes": 1164562,
+      "sha256": "445af2eab030a16b9171ea8bdda7ebf7d96bda2df88ee182a464252f6e05e20d"
+    },
+    "python-3.14.10-embed-amd64.zip": {
+      "bytes": 12619664,
+      "sha256": "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159"
+    }
+  },
+  "license_paths_in_dependency_archives": {
+    "python-3.14.10-embed-amd64.zip": [
+      "LICENSE.txt"
+    ],
+    "fonttools-4.63.0-py3-none-any.whl": [
+      "fonttools-4.63.0.dist-info/licenses/LICENSE",
+      "fonttools-4.63.0.dist-info/licenses/LICENSE.external"
+    ]
+  },
+  "distribution_zip": {
+    "name": "Hela_CZ_v09_Beta_distribuce.zip",
+    "bytes": 15803215,
+    "sha256": "839fee27ddf19aad6272cd8db1d2dd550d2154fced13337cf9b8f17b60429571"
+  },
+  "test_fixture_hashes": {
+    "Game.locres": "d316cfb687d4dff74e70ad4a8d05c9dc73469279a89ac46b04667762d8bb6464",
+    "Quentin.ufont": "fe63abbe731969ba70b77851c3b29eb8d59e941f5bd737c661a4b383666ff0d0"
+  }
+}

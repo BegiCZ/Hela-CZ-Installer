@@ -1,0 +1,10 @@
+=== RUN   TestExtractExactPayload
+--- PASS: TestExtractExactPayload (0.01s)
+=== RUN   TestPayloadCacheExcluded
+--- PASS: TestPayloadCacheExcluded (0.00s)
+=== RUN   TestPayloadCollisionRefused
+--- PASS: TestPayloadCollisionRefused (0.00s)
+=== RUN   TestOverlayRead
+--- PASS: TestOverlayRead (0.00s)
+PASS
+ok  	command-line-arguments	0.016s

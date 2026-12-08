@@ -1,0 +1,2 @@
+Build launcher: cd launcher; GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o ../builder/launcher.bin main.go payload.go overlay.go
+Build builder: cd builder; GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o Vytvorit_Hela_CZ_Offline.exe main.go build.go

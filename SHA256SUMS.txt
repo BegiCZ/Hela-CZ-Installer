@@ -1,0 +1,2 @@
+4b66a38370fe8dc64c30c4929c2182b41f998c803509e840f002c82423e20403  Hela_CZ_Setup_v09_Beta.exe
+839fee27ddf19aad6272cd8db1d2dd550d2154fced13337cf9b8f17b60429571  Hela_CZ_v09_Beta_distribuce.zip
