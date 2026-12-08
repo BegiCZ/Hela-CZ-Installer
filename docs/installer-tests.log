@@ -1,0 +1,60 @@
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+PASS Game Pass discovery: drive / Games / Hela
+PASS Steam VDF and appmanifest discovery (synthetic)
+PASS Read-only PAK extraction, exact original source hashes
+PASS Zlib-compressed entry extraction (synthetic)
+PASS Encrypted PAK refused
+PASS Changed original localization refused
+'created' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+PC Game Pass / Microsoft Store; SHA-256 původní lokalizace odpovídá ověřenému exportu.
+Používám přibalenou Loru a referenční písmo (OFL).
+Získávám ověřený originální Quentin pouze pro lokální úpravu.
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+Quentin: originál SHA-256 FE63ABBE731969BA70B77851C3B29EB8D59E941F5BD737C661A4B383666FF0D0
+Quentin: 14 znaků doplněno; nový TrueType SHA-256 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A
+Quentin: maximální rozdíl obrysových mezí 0.75 / 1000 jednotek; šířky posunu zachovány.
+Instalace dokončena. Záloha: /tmp/tmphe0eqpm3/Games/Hela/Content/Hela/Content/Hela_CZ_Installer_Backup/backup-99834a3dc5754c53ae8e8a7ca014e060
+Ověřen skutečný záznam Quentin.ufont v PAK: 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A; TrueType; U+011B = ecaron
+PASS Clean install, local Quentin, all Czech characters validated
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+Quentin: originál SHA-256 FE63ABBE731969BA70B77851C3B29EB8D59E941F5BD737C661A4B383666FF0D0
+Quentin: 14 znaků doplněno; nový TrueType SHA-256 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A
+Quentin: maximální rozdíl obrysových mezí 0.75 / 1000 jednotek; šířky posunu zachovány.
+Již nainstalována stejná česká data. Beze změny.
+Ověřen skutečný záznam Quentin.ufont v PAK: 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A; TrueType; U+011B = ecaron
+PASS Existing standalone v0.9 no-op, fonts and archives byte identical
+PASS Original archive and unrelated mod unchanged
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+Quentin: originál SHA-256 FE63ABBE731969BA70B77851C3B29EB8D59E941F5BD737C661A4B383666FF0D0
+Quentin: 14 znaků doplněno; nový TrueType SHA-256 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A
+Quentin: maximální rozdíl obrysových mezí 0.75 / 1000 jednotek; šířky posunu zachovány.
+Aktualizováno. Předchozí PAK uložen: /tmp/tmphe0eqpm3/Games/Hela/Content/Hela/Content/Hela_CZ_Installer_Backup/update-922eaed6c94e44d4a108908dbf78484f/previous.pak
+Ověřen skutečný záznam Quentin.ufont v PAK: 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A; TrueType; U+011B = ecaron
+PASS Transactional localization update preserves seven font entries and companions
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+Quentin: originál SHA-256 FE63ABBE731969BA70B77851C3B29EB8D59E941F5BD737C661A4B383666FF0D0
+Quentin: 14 znaků doplněno; nový TrueType SHA-256 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A
+Quentin: maximální rozdíl obrysových mezí 0.75 / 1000 jednotek; šířky posunu zachovány.
+Nedokončená aktualizace vrácena.
+PASS Blocked update: exact rollback, journal restored
+Quentin: offline SHA-256 ověřen: C1434773B367323645E4479566C8EA5BB519971495A24273727492B6CEDBD2A8
+Quentin: originál SHA-256 FE63ABBE731969BA70B77851C3B29EB8D59E941F5BD737C661A4B383666FF0D0
+Quentin: 14 znaků doplněno; nový TrueType SHA-256 402F98B4446857CC4B7A03634961F661C7D9223FF46A79A5EBEACF64B235BA9A
+Quentin: maximální rozdíl obrysových mezí 0.75 / 1000 jednotek; šířky posunu zachovány.
+Nedokončená aktualizace vrácena.
+PASS Failed journal commit after write: exact rollback
+PASS Changed mod never overwritten/deleted
+Obnoveno přesně do stavu před instalací. Záloha ponechána.
+PASS Uninstall restores clean original state
+PC Game Pass / Microsoft Store; SHA-256 původní lokalizace odpovídá ověřenému exportu.
+Používám přibalenou Loru a referenční písmo (OFL).
+Instalace dokončena. Záloha: /tmp/tmphe0eqpm3/Games/Hela/Content/Hela/Content/Hela_CZ_Installer_Backup/backup-2346122a17cf4226a70d75b936ed0cf6
+Obnoveno přesně do stavu před instalací. Záloha ponechána.
+PASS No Quentin permission: original font not extracted or replaced
+PASS Concurrent operation rejected
+PC Game Pass / Microsoft Store; Jiná verze původního souboru: Hela/Content/Localization/Game/en/Game.locres
+PASS Unknown source rejected by default
+'created' timestamp seems very low; regarding as unix timestamp
+PASS Quentin: all 14 glyphs created, previous outlines and advances checked
+TOTAL 18

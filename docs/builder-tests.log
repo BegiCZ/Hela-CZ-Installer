@@ -1,0 +1,8 @@
+=== RUN   TestOverlay
+--- PASS: TestOverlay (0.00s)
+=== RUN   TestOutputCollision
+--- PASS: TestOutputCollision (0.00s)
+=== RUN   TestMissingAndBadRuntime
+--- PASS: TestMissingAndBadRuntime (0.00s)
+PASS
+ok  	command-line-arguments	0.004s
